@@ -10,6 +10,7 @@ dist/
 .pytest_cache/
 
 # Env files — NEVER commit real keys
+.env
 backend/.env
 
 # Node
@@ -23,6 +24,6 @@ frontend/.vite/
 Thumbs.db
 
 # IDE
+.vscode/
 .idea/
 *.swp
-config.bat
