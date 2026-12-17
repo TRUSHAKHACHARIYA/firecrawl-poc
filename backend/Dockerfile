@@ -9,4 +9,7 @@ COPY . .
 
 EXPOSE 8000
 
+# run as a normal user, not root
+RUN useradd --create-home --uid 10001 app && chown -R app:app /app
+USER app
 CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
